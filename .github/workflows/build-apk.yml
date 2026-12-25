@@ -18,7 +18,7 @@ jobs:
 
       - name: Extract calculator project
         run: |
-          unzip -q QuickCalculator-source.zip -d .
+          unzip -q NovaCalculator-source.zip -d .
           test -f QuickCalculator/app/build.gradle
 
       - name: Set up Java
